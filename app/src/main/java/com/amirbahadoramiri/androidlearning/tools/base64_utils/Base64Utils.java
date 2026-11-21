@@ -1,4 +1,4 @@
-package com.amirbahadoramiri.androidlearning.tools.base64pro;
+package com.amirbahadoramiri.androidlearning.tools.base64_utils;
 
 import android.util.Base64;
 import java.nio.charset.StandardCharsets;
@@ -9,7 +9,7 @@ import java.nio.charset.StandardCharsets;
  *   Github: https://github.com/AmirBahadorAmiri
  */
 
-public class Base64Pro {
+public class Base64Utils {
 
     public static String base64HighEncoding(String str) {
         return base64Encode(reverse(base64Encode(str)));
